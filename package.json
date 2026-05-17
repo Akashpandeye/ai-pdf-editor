@@ -1,0 +1,15 @@
+{
+  "name": "ai-pdf-editor",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @ai-pdf-editor/web",
+    "dev:api": "npm run dev --workspace @ai-pdf-editor/api",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "@ai-pdf-editor/api",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node -e \"console.log('API build scaffold only')\"",
+    "dev": "node -e \"console.log('API scaffold only')\"",
+    "typecheck": "node -e \"console.log('API typecheck scaffold only')\""
+  }
+}
